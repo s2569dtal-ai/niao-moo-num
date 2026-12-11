@@ -1,6 +1,6 @@
 // เอฟเฟกต์ค่อยๆ ปรากฏ และแตะ LINE ID ด้านบนเพื่อคัดลอก
 document.addEventListener('DOMContentLoaded', () => {
-  const items = document.querySelectorAll('.head, figure, .order');
+  const items = document.querySelectorAll('.head, .poster figure, .order');
   items.forEach((el, i) => {
     el.classList.add('reveal');
     setTimeout(() => el.classList.add('show'), 150 + i * 150);
